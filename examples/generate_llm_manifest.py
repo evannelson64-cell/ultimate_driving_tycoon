@@ -11,7 +11,7 @@ from pathlib import Path
 
 def generate_llm_manifest():
     """Combine spec files into a single manifest for LLM import."""
-    spec_dir = Path(__file__).parent / "spec"
+    spec_dir = Path(__file__).parent.parent / "spec"
     
     manifest = {
         "project": "ultimate-driving-tycoon",
