@@ -1,0 +1,25 @@
+{
+  "Vehicle": {
+    "type": "object",
+    "description": "A vehicle in the tycoon game",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Unique vehicle identifier"
+      },
+      "name": {
+        "type": "string",
+        "description": "Display name of the vehicle"
+      },
+      "speed": {
+        "type": "number",
+        "description": "Current speed in mph"
+      },
+      "owner_id": {
+        "type": "string",
+        "description": "ID of the player who owns this vehicle"
+      }
+    },
+    "required": ["id", "name", "speed", "owner_id"]
+  }
+}

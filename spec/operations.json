@@ -1,0 +1,91 @@
+{
+  "operations": {
+    "accelerate": {
+      "description": "Increase a vehicle's speed by a given amount",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "vehicle_id": {
+            "type": "string",
+            "description": "ID of the vehicle to accelerate"
+          },
+          "delta": {
+            "type": "number",
+            "description": "Speed increase in mph (positive number)"
+          }
+        },
+        "required": ["vehicle_id", "delta"]
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "description": "Whether the operation succeeded"
+          },
+          "new_speed": {
+            "type": "number",
+            "description": "New speed after acceleration"
+          },
+          "message": {
+            "type": "string",
+            "description": "Status message"
+          }
+        }
+      }
+    },
+    "brake": {
+      "description": "Decrease a vehicle's speed by a given amount",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "vehicle_id": {
+            "type": "string",
+            "description": "ID of the vehicle to brake"
+          },
+          "delta": {
+            "type": "number",
+            "description": "Speed decrease in mph (positive number)"
+          }
+        },
+        "required": ["vehicle_id", "delta"]
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "new_speed": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "get_vehicle": {
+      "description": "Retrieve a vehicle's current state by ID",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "vehicle_id": {
+            "type": "string",
+            "description": "ID of the vehicle"
+          }
+        },
+        "required": ["vehicle_id"]
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "vehicle": {
+            "type": "object",
+            "description": "Vehicle data matching vehicles.json schema"
+          },
+          "found": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}
